@@ -23,5 +23,7 @@ The main features of the application are:
 
 # Autores
 [Jessica Barbosa](https://github.com/JessicaLBarbosa)
+
 [Diogo Lima](https://github.com/DiogoLima1)
+
 [Pedro Freire](https://github.com/pedro1998henrique)
