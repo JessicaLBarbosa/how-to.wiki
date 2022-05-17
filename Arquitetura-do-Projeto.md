@@ -1,2 +1,35 @@
 # Definições de Arquitetura
 
+## Estrutura das Pastas
+- Src/  
+  - Application/  
+    - Adapters (opcional)/ - (Design Pattern: Adapters)  
+    - Config/  
+    - Decorators/ - (Design Pattern: Decorator)  
+    - Http/  
+       - Routes/   
+    - Factories/ (Design Pattern: Factory)  
+    - Middlewares/   
+    - Services/  
+    - Usecases/  
+  - Data/  
+    - Database/  
+    - Models/   
+    - Repositories/   
+    - Factories/   
+    - Validation/  
+  - Infra/   
+    - Database/  
+    - Cryptography/  
+  - Domain/   
+    - Entities/   
+    - Models/   
+    - Factories/ - (Design Pattern: Factory)   
+    - Usecases/  
+    - Services/  
+  - Presentation/  
+    - Controllers/  
+    - Protocols/  
+    - Errors/  
+    - Helpers/  
+    - Validation/  
