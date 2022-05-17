@@ -1,7 +1,8 @@
 # Definições de Arquitetura
 
 ## Estrutura das Pastas
-- _**src/**_ 
+
+### Pasta src
   - application/  
     - adapters/   
     - config/  
@@ -34,7 +35,7 @@
     - helpers/  
     - validation/  
 
-- _**test/**_ 
+### Pasta test
   - application/  
     - adapters/     
     - config/  
