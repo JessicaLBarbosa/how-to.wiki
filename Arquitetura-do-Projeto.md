@@ -34,7 +34,7 @@
     - helpers/  
     - validation/  
 
-- _**src/**_ 
+- _**test/**_ 
   - application/  
     - adapters (opcional)/ - (Design Pattern: Adapters)  
     - config/  
