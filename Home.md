@@ -6,11 +6,17 @@
 Descrevendo o projeto...
 
 ## Tecnologias Utilizadas
-### Tec
+### Tec 1
+descrição
+
+### Tec 2
 descrição
 
 ## Serviços Utilizados
-### Serviço
+### Serviço 1
+descrição
+
+### Serviço 2
 descrição
 
 # Features
