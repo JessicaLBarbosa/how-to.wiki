@@ -37,8 +37,24 @@ The Decorator design pattern could be simply used to refactor the code base and 
 # Design Pattern: Factory
 
 ## What is the Factory Method design pattern?
+Factory Method, also known as Virtual Constructor, belongs to the category of creational design patterns. The intention of this design pattern is described as define an interface for creating an object, but let subclasses decide which class to instantiate. Factory Method lets a class defer instantiation to sub­classes.
+
+That is, the Factory Method design pattern defines an interface for a class responsible for creating an object, hence deferring the instantiation to specific classes implementing this interface. This resolves the issue of creating objects directly within the class which uses them.
 
 
 
 
 ## Applicability
+
+
+teste
+descr
+ex:   
+`describe('', () => {   
+  test('', () => {   
+                  
+  })    
+})      
+`    
+
+
