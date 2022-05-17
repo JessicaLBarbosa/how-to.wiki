@@ -3,12 +3,12 @@
 ## Estrutura das Pastas
 - _**src/**_ 
   - application/  
-    - adapters (opcional)/ - (Design Pattern: Adapters)  
+    - adapters/   
     - config/  
-    - decorators/ - (Design Pattern: Decorator)  
+    - decorators/   
     - http/  
        - routes/   
-    - factories/ (Design Pattern: Factory)  
+    - factories/   
     - middlewares/   
     - services/  
     - usecases/  
@@ -24,7 +24,7 @@
   - domain/   
     - entities/   
     - models/   
-    - factories/ - (Design Pattern: Factory)   
+    - factories/       
     - usecases/  
     - services/  
   - presentation/  
@@ -36,12 +36,12 @@
 
 - _**test/**_ 
   - application/  
-    - adapters (opcional)/ - (Design Pattern: Adapters)  
+    - adapters/     
     - config/  
-    - decorators/ - (Design Pattern: Decorator)  
+    - decorators/     
     - http/  
        - routes/   
-    - factories/ (Design Pattern: Factory)  
+    - factories/    
     - middlewares/   
     - services/  
     - usecases/  
@@ -57,7 +57,7 @@
   - domain/   
     - entities/   
     - models/   
-    - factories/ - (Design Pattern: Factory)   
+    - factories/     
     - usecases/  
     - services/  
   - presentation/  
